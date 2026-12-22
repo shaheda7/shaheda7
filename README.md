@@ -17,8 +17,9 @@ Designing the platforms, patterns, and guardrails that turn AI and data ideas in
 
 ## What I build
 
-- **AI agents & workflows:** Exploring agentic systems and scenario simulation, including a [Microsoft 365 Copilot agent proof of concept](https://github.com/shaheda7/twin-life-enterprise).
-- **Data platforms:** Designing with SQL, NoSQL, and Azure Cosmos DB in mind, informed by cloud and data architecture work.
+- **AI agents & workflows:** Creating agents for business analysis and solution design tasks, and exploring scenario simulation through a [Microsoft 365 Copilot agent proof of concept](https://github.com/shaheda7/twin-life-enterprise).
+- **Data platforms:** Working with Azure Data Factory (ADF), SQL, NoSQL, and Azure Cosmos DB across data and cloud architecture.
+- **Power Platform:** Working with Microsoft Power Platform to support business and solution needs.
 - **Cloud & platform engineering:** Working across Azure, AWS, Kubernetes, infrastructure as code, and CI/CD to support cloud-native systems.
 - **Architecture & governance:** Documenting design trade-offs and security decisions, including [architecture decision records](https://github.com/shaheda7/docs-adr).
 
