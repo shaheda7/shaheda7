@@ -30,6 +30,42 @@ Designing the platforms, patterns, and guardrails that turn AI and data ideas in
 
 A declarative agent proof of concept for scenario simulation and architecture comparison, with a sample simulation microservice and demo materials.
 
+#### Architecture at a glance
+
+```mermaid
+flowchart TB
+    U["User<br/>Scenario and comparison request"]
+
+    subgraph A["Agent environment · intended integration"]
+        C["Copilot Chat / Agents Playground"]
+        M["Declarative agent configuration<br/>Intents and connector"]
+        C -.-> M
+    end
+
+    subgraph S["Local Node.js service · implemented"]
+        API["Simulation API<br/>POST /simulate · POST /compare<br/>GET /results/:id"]
+        KPI["Mock KPI calculations<br/>Cost · risk · time to market"]
+        MEM[("In-memory results")]
+        API --> KPI
+        KPI --> MEM
+        MEM --> API
+    end
+
+    CLI["Developer / curl"]
+    G["Grounding sources<br/>SharePoint · Foundry · Fabric<br/>Configuration required"]
+
+    U -.->|"Prompt"| C
+    M -.->|"Intended HTTP connector"| API
+    API -.->|"Intended results"| M
+    M -.->|"Intended summary"| U
+    CLI -->|"Local HTTP request"| API
+    G -.->|"Planned grounding"| M
+```
+
+Solid arrows show service-side flow or local testing; dashed arrows show the intended agent and grounding integrations. The diagram shows logical boundaries, **not an established secure deployment**. The service uses HTTP; bearer authentication is optional and excludes `/health`. HTTPS is described in the project documentation but is not enabled by the current service entry point. Results are illustrative and stored in memory.
+
+[Explore the service](https://github.com/shaheda7/twin-life-enterprise/tree/HEAD/microservice) · [Agent configuration](https://github.com/shaheda7/twin-life-enterprise/blob/HEAD/agent.yaml) · [Demo flow](https://github.com/shaheda7/twin-life-enterprise/blob/HEAD/DEMO_SCRIPT.md)
+
 ### 🧭 [AI Architect Roadmap](https://github.com/shaheda7/ai-architect-roadmap)
 **AI architecture · Learning tracker · Agent exploration**
 
