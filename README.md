@@ -9,19 +9,18 @@ Designing the platforms, patterns, and guardrails that turn AI and data ideas in
 [![GitHub](https://img.shields.io/badge/GitHub-shaheda7-181717?style=for-the-badge&logo=github)](https://github.com/shaheda7)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin)](https://www.linkedin.com/in/shaheda-basha/)
 
-**[Explore projects](#project-dashboard)** · **[Monthly project log](#monthly-project-log)** · **[Architecture approach](#architecture-approach)**
+**[What I build](#what-i-build)** · **[Explore projects](#project-dashboard)** · **[Monthly project log](#monthly-project-log)**
 
 </div>
 
 ---
 
-## The focus
+## What I build
 
-I explore the intersection of **AI, data, cloud-native platforms, and solution architecture**: from agent workflows and architecture decisions to the infrastructure and automation that support them.
-
-| AI & agents | Data platforms | Platform engineering | Architecture & design |
-|:--|:--|:--|:--|
-| Agent workflows · GenAI · scenario simulation | Data systems · SQL & NoSQL · Azure Cosmos DB | Azure · AWS · Kubernetes · CI/CD | System design · trade-offs · architecture decisions |
+- **AI agents & workflows:** Exploring agentic systems and scenario simulation, including a [Microsoft 365 Copilot agent proof of concept](https://github.com/shaheda7/twin-life-enterprise).
+- **Data platforms:** Designing with SQL, NoSQL, and Azure Cosmos DB in mind, informed by cloud and data architecture work.
+- **Cloud & platform engineering:** Working across Azure, AWS, Kubernetes, infrastructure as code, and CI/CD to support cloud-native systems.
+- **Architecture & governance:** Documenting design trade-offs and security decisions, including [architecture decision records](https://github.com/shaheda7/docs-adr).
 
 ## Project dashboard
 
