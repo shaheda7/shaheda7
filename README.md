@@ -58,11 +58,14 @@ I use architecture to connect the **why** behind a solution to its **components,
 
 ## Monthly project log
 
-One place to document what I explore and build across AI, data platforms, and architecture. Add a new entry each month when there is a project to share.
+Selected repository activity across AI, data platforms, and architecture. Dates indicate activity, not necessarily project completion.
 
 | Month | Project | Focus | Evidence |
 |:--|:--|:--|:--|
-| _Add month_ | _Project name_ | _Problem, approach, and learning_ | _Repository or architecture link_ |
+| Dec 2026 | [AI & Data Profile Dashboard](https://github.com/shaheda7/shaheda7) | Created a GitHub profile dashboard to bring together AI, data, and architecture work. | [Dashboard](https://github.com/shaheda7/shaheda7#readme) |
+| Sep 2026 | [AI in Actions](https://github.com/shaheda7/skills-ai-in-actions) | GitHub Skills exercise: added an AI inference workflow and refined its prompt and response display. | [Workflow commit](https://github.com/shaheda7/skills-ai-in-actions/commit/0b4b975c7e899f6ee8b028e7a4f9afa3781ab28e) |
+| Sep 2026 | [Hello GitHub Actions](https://github.com/shaheda7/skills-hello-github-actions) | GitHub Skills exercise: added a workflow to post a welcome comment on pull requests. | [Workflow commit](https://github.com/shaheda7/skills-hello-github-actions/commit/755b2880af0fe63fd8085b6f5e4b7d1f939c3d1f) |
+| Jul 2026 | [Twin Life Enterprise](https://github.com/shaheda7/twin-life-enterprise) | Updated the next steps for a Copilot agent and architecture-simulation proof of concept. | [README update](https://github.com/shaheda7/twin-life-enterprise/commit/d0b1a442785344d83baa987534443d03ab830520) |
 
 <details>
 <summary><b>Monthly entry template</b></summary>
